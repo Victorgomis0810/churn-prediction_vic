@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Règles du projet ---
+# Jeu de données : jamais poussé sur GitHub
+data/*
+!data/.gitkeep
+
+# Environnement virtuel
+.venv/
+
+# Fichiers macOS
+.DS_Store
+
+# Secrets (au cas où)
+.env
+kaggle.json
